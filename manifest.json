@@ -1,0 +1,18 @@
+{
+  "short_name": "Venta de Hosting",
+  "name": "Venta de Hosting",
+  "lang": "es",
+  "description": "tienda de hosting de buenos precios con los mejores ofertas",
+  "icons": [
+    {
+      "src": "/Hosting/res/logo-pacium.png",
+      "type": "image/png",
+      "sizes": "500x500"
+    }
+  ],
+  "start_url": "index.html",
+  "display": "standalone",
+  "background_color": "white",
+  "theme_color": "blue",
+  "orientation": "natural"
+}

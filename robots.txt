@@ -1,0 +1,6 @@
+User-agent: * Aplica a todo los bots.
+Disallow: /api/
+
+Allow: /res/logo-pacium.png
+Allow: /
+Sitemap: https://hydrarep.com/api/repo/14032/Hosting/sitemap.xml
